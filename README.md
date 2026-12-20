@@ -19,7 +19,9 @@ A basic Python console application that performs simple banking operations like 
    ```bash
    python banking_system.py
 
-   --- Simple Banking System ---
+   ## Sample Output
+```text
+--- Simple Banking System ---
 1. Check Balance
 2. Deposit Money
 3. Withdraw Money
@@ -27,4 +29,3 @@ A basic Python console application that performs simple banking operations like 
 Enter your choice: 2
 Enter amount to deposit: 500
 Deposited 500.0 successfully. Current balance: 500.0
-
